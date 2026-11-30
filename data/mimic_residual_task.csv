@@ -1,0 +1,10 @@
+dataset,model,seed,r2_test,n
+mimicbp_residual,ridge,0,0.7047645265350354,12750
+mimicbp_residual,mlp,0,0.8293419093353513,12750
+mimicbp_residual,gbm,0,0.8948737327305997,12750
+mimicbp_residual,ridge,1,0.6849535678827123,12750
+mimicbp_residual,mlp,1,0.8214880308867932,12750
+mimicbp_residual,gbm,1,0.8863407775677349,12750
+mimicbp_residual,ridge,2,0.6875237939934002,12750
+mimicbp_residual,mlp,2,0.8193741975963469,12750
+mimicbp_residual,gbm,2,0.8859295076228841,12750

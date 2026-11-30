@@ -1,0 +1,11 @@
+dataset,target,amp_r2,n,note
+vitaldb_norm,sbp_amp,0.008400178803882663,2052,段级收缩压（监护仪测得）
+vitaldb_raw,sbp_amp,0.6605807057695054,2052,段级收缩压（监护仪测得）
+vitaldb_norm,wave_amp,0.008591581292353823,2052,波形自身的峰-谷幅度
+vitaldb_raw,wave_amp,1.0,2052,波形自身的峰-谷幅度
+vitaldb_norm,wave_shape,0.0015206680214131518,2052,波形的去均值形状能量
+vitaldb_raw,wave_shape,0.8622102274781525,2052,波形的去均值形状能量
+pwdb_rad,pwdb_sbp_a,0.0,3833,PWDB SBP_a
+pwdb_rad,pwdb_dbp_a,0.0,3833,PWDB DBP_a
+pwdb_rad,pwdb_mbp_a,0.0,3833,PWDB MBP_a
+pwdb_rad,pwdb_pp_a,0.0,3833,PWDB PP_a
