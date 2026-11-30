@@ -3,7 +3,7 @@
 Code and archived results for the study; the article itself is submitted
 separately and is not part of this repository.
 
-Repository: <https://github.com/OWNER/attribution-granularity-fidelity>
+Repository: <https://github.com/ccartermices/attribution-granularity-fidelity>
 (replace `OWNER` with the account the repository is published under, and point
 the *Code availability* statement of the article at the same URL).
 
